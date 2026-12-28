@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.krakonjac300-pixel/agent-media-toolkit",
+  "name": "io.github.bynikomurphy/agent-media-toolkit",
   "description": "15 media & data tools for AI agents: search, transcribe, subtitles, voiceover, translate & more.",
   "version": "1.0.0",
   "repository": {
-    "url": "https://github.com/krakonjac300-pixel/agent-media-toolkit-mcp",
+    "url": "https://github.com/bynikomurphy/agent-media-toolkit-mcp",
     "source": "github"
   },
   "remotes": [
